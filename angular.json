@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "hackathon-go": {
+    "proj": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -63,10 +63,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "hackathon-go:build:production"
+              "buildTarget": "proj:build:production"
             },
             "development": {
-              "buildTarget": "hackathon-go:build:development"
+              "buildTarget": "proj:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -92,5 +92,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "1628068b-1d59-4066-a3f3-2e965755f50e"
   }
 }
