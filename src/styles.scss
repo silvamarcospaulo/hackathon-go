@@ -1,1 +1,22 @@
-/* You can add global styles to this file, and also import other style files */
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background-color: #f6f7fb;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+  color: #253140;
+}
+
+app-root {
+  display: block;
+  min-height: 100%;
+}
